@@ -599,3 +599,18 @@ body {
   .task-meta { font-size: 0.8rem; }
   .task-item { padding: 0.9rem; }
 }
+
+/* Professional design layer: system fonts + inline SVG icons, no external assets. */
+*{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,Arial,sans-serif}
+.ic{width:1.05em;height:1.05em;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.18em}
+.logo .ic{width:34px;height:34px}.stat-icon .ic{width:24px;height:24px}.empty-state .ic{width:44px;height:44px;opacity:.55}
+button,label.tool-btn,.tab-btn,.filter-btn{transition:transform .12s,background .15s,border-color .15s,filter .15s}
+button:hover,label.tool-btn:hover{filter:brightness(1.1)}button:active{transform:scale(.98)}
+:focus-visible{outline:3px solid #818cf8;outline-offset:2px}
+input,select,textarea{transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px #6366f133}
+.empty-state{border:1.5px dashed rgba(148,163,184,.45);border-radius:var(--radius-lg);padding:2.2rem 1rem;text-align:center;color:var(--text-secondary)}
+.toast{border:1px solid #34d39966;box-shadow:0 16px 40px -16px #000c}
+::selection{background:#6366f155}
+@media(max-width:640px){body{padding:1rem .7rem}.stats-section{grid-template-columns:1fr 1fr}.app-header h1{font-size:1.7rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
