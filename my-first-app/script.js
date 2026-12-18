@@ -289,11 +289,11 @@ function renderTasks() {
 
         const today = new Date().toISOString().slice(0, 10);
         const overdue = task.due && !task.completed && task.due < today;
-        const dueBadge = task.due ? `<span class="badge ${overdue ? 'badge-overdue' : 'badge-due'}"><i class="fa-regular fa-calendar"></i> ${overdue ? 'متأخرة: ' : ''}${escapeHtml(task.due)}</span>` : '';
+        const dueBadge = task.due ? `<span class="badge ${overdue ? 'badge-overdue' : 'badge-due'}"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg> ${overdue ? 'متأخرة: ' : ''}${escapeHtml(task.due)}</span>` : '';
         li.innerHTML = `
             <div class="task-left">
                 <div class="task-checkbox" role="checkbox" tabindex="0" aria-checked="${task.completed}" aria-label="تحديد المهمة كمكتملة" onclick="toggleTask('${task.id}')" onkeydown="if(event.key===' '||event.key==='Enter'){event.preventDefault();toggleTask('${task.id}')}">
-                    ${task.completed ? '<i class="fa-solid fa-check"></i>' : ''}
+                    ${task.completed ? '<svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>' : ''}
                 </div>
                 <div class="task-content-wrapper">
                     <span class="task-text">${escapeHtml(task.text)}</span>
@@ -301,16 +301,16 @@ function renderTasks() {
                         <span class="badge badge-category">${escapeHtml(task.category)}</span>
                         <span class="badge priority-${escapeHtml(task.priority)}">أولوية: ${escapeHtml(task.priority)}</span>
                         ${dueBadge}
-                        <span><i class="fa-regular fa-clock"></i> ${formatDate(task.createdAt)}</span>
+                        <span><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg> ${formatDate(task.createdAt)}</span>
                     </div>
                 </div>
             </div>
             <div class="task-actions">
                 <button class="icon-btn" onclick="editTask('${task.id}')" title="تعديل المهمة" aria-label="تعديل المهمة">
-                    <i class="fa-solid fa-pen"></i>
+                    <svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg>
                 </button>
                 <button class="icon-btn delete-btn" onclick="deleteTask('${task.id}')" title="حذف المهمة" aria-label="حذف المهمة">
-                    <i class="fa-solid fa-trash-can"></i>
+                    <svg class="ic" aria-hidden="true"><use href="#i-trash-can"/></svg>
                 </button>
             </div>
         `;
@@ -368,9 +368,9 @@ function renderNotes() {
                 <p class="note-content">${escapeHtml(note.content)}</p>
             </div>
             <div class="note-footer">
-                <span class="note-date"><i class="fa-regular fa-calendar"></i> ${formatDate(note.createdAt)}</span>
+                <span class="note-date"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg> ${formatDate(note.createdAt)}</span>
                 <button class="icon-btn delete-btn" onclick="deleteNote('${note.id}')" title="حذف الملاحظة">
-                    <i class="fa-solid fa-trash-can"></i>
+                    <svg class="ic" aria-hidden="true"><use href="#i-trash-can"/></svg>
                 </button>
             </div>
         `;

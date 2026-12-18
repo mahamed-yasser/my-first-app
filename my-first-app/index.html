@@ -4,20 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>إدارة المهام والملاحظات | Task & Notes App</title>
-    <!-- Google Fonts: Cairo -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="theme-color" content="#0f172a">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-list-check" viewBox="0 0 24 24"><path d="M4 6l2 2 4-4M4 14l2 2 4-4M13 6h7M13 14h7M13 20h7"/></symbol><symbol id="i-tasks" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18zM8.5 12.5l2.5 2.5 5-6"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18zM12 7v5l3 2"/></symbol><symbol id="i-note-sticky" viewBox="0 0 24 24"><path d="M6 3h12v12l-6 6H6zM18 15h-6v6"/></symbol><symbol id="i-magnifying-glass" viewBox="0 0 24 24"><path d="M11 19a8 8 0 1 1 0-16 8 8 0 0 1 0 16zM21 21l-4.3-4.3"/></symbol><symbol id="i-xmark" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-list-ul" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></symbol><symbol id="i-sticky-note" viewBox="0 0 24 24"><path d="M6 3h12v12l-6 6H6zM18 15h-6v6"/></symbol><symbol id="i-plus-circle" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18zM12 8v8M8 12h8"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M4 4h7l9 9-7 7-9-9zM8 8h.01"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4h11l-2 4 2 4H5"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M5 5h14v15H5zM5 10h14M8 3v4M16 3v4"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-broom" viewBox="0 0 24 24"><path d="M14 3l7 7M12 8l4 4-2 8H5l2-8zM5 20h9"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15V4M7 8l5-5 5 5M5 20h14"/></symbol><symbol id="i-clipboard" viewBox="0 0 24 24"><path d="M7 4h10v17H7zM10 4a2 2 0 0 1 4 0M10 11h4M10 15h4"/></symbol><symbol id="i-pen-to-square" viewBox="0 0 24 24"><path d="M5 19h14M14 5l5 5L9 20H4v-5z"/></symbol><symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 1 9-9c0 3-2 4-5 4h-2a2 2 0 0 0-1 4zM7.5 10h.01M12 7h.01M16.5 10h.01"/></symbol><symbol id="i-folder-open" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9H5zM3 19l2-8h16l-2 8z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M14 5l5 5L9 20H4v-5z"/></symbol><symbol id="i-trash-can" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></symbol></defs></svg>
     <div class="app-container">
         <!-- Header -->
         <header class="app-header">
             <div class="logo">
-                <i class="fa-solid fa-list-check"></i>
+                <svg class="ic" aria-hidden="true"><use href="#i-list-check"/></svg>
                 <h1>مهامي وملاحظاتي</h1>
             </div>
             <p class="subtitle">نظم يومك بإنتاجية وسهولة</p>
@@ -26,28 +22,28 @@
         <!-- Stats Counter -->
         <section class="stats-section">
             <div class="stat-card">
-                <div class="stat-icon total"><i class="fa-solid fa-tasks"></i></div>
+                <div class="stat-icon total"><svg class="ic" aria-hidden="true"><use href="#i-tasks"/></svg></div>
                 <div class="stat-info">
                     <span class="stat-value" id="total-tasks-count">0</span>
                     <span class="stat-label">إجمالي المهام</span>
                 </div>
             </div>
             <div class="stat-card">
-                <div class="stat-icon completed"><i class="fa-solid fa-circle-check"></i></div>
+                <div class="stat-icon completed"><svg class="ic" aria-hidden="true"><use href="#i-circle-check"/></svg></div>
                 <div class="stat-info">
                     <span class="stat-value" id="completed-tasks-count">0</span>
                     <span class="stat-label">المهام المكتملة</span>
                 </div>
             </div>
             <div class="stat-card">
-                <div class="stat-icon pending"><i class="fa-solid fa-clock"></i></div>
+                <div class="stat-icon pending"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></div>
                 <div class="stat-info">
                     <span class="stat-value" id="pending-tasks-count">0</span>
                     <span class="stat-label">قيد الانتظار</span>
                 </div>
             </div>
             <div class="stat-card">
-                <div class="stat-icon notes"><i class="fa-solid fa-note-sticky"></i></div>
+                <div class="stat-icon notes"><svg class="ic" aria-hidden="true"><use href="#i-note-sticky"/></svg></div>
                 <div class="stat-info">
                     <span class="stat-value" id="total-notes-count">0</span>
                     <span class="stat-label">الملاحظات</span>
@@ -58,17 +54,17 @@
         <!-- Controls: Search & Tabs -->
         <section class="controls-section">
             <div class="search-box">
-                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <svg class="ic search-icon" aria-hidden="true"><use href="#i-magnifying-glass"/></svg>
                 <input type="text" id="search-input" placeholder="ابحث في المهام والملاحظات...">
-                <button type="button" id="clear-search-btn" class="clear-btn hidden"><i class="fa-solid fa-xmark"></i></button>
+                <button type="button" id="clear-search-btn" class="clear-btn hidden"><svg class="ic" aria-hidden="true"><use href="#i-xmark"/></svg></button>
             </div>
 
             <div class="view-tabs">
                 <button class="tab-btn active" data-tab="tasks-view">
-                    <i class="fa-solid fa-list-ul"></i> المهام
+                    <svg class="ic" aria-hidden="true"><use href="#i-list-ul"/></svg> المهام
                 </button>
                 <button class="tab-btn" data-tab="notes-view">
-                    <i class="fa-solid fa-sticky-note"></i> الملاحظات
+                    <svg class="ic" aria-hidden="true"><use href="#i-sticky-note"/></svg> الملاحظات
                 </button>
             </div>
         </section>
@@ -79,24 +75,24 @@
             <section id="tasks-view" class="view-content active-view">
                 <!-- Task Creation Form -->
                 <div class="card form-card">
-                    <h2><i class="fa-solid fa-plus-circle"></i> إضافة مهمة جديدة</h2>
+                    <h2><svg class="ic" aria-hidden="true"><use href="#i-plus-circle"/></svg> إضافة مهمة جديدة</h2>
                     <form id="add-task-form">
                         <div class="form-row">
                             <input type="text" id="task-input" placeholder="ما هي مهمتك التالية؟" required>
                         </div>
                         <div class="form-options">
                             <div class="select-group">
-                                <label for="task-category"><i class="fa-solid fa-tag"></i> التصنيف:</label>
+                                <label for="task-category"><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg> التصنيف:</label>
                                 <select id="task-category">
                                     <option value="عام">عام</option>
-                                    <option value="عمل">عمل 💼</option>
-                                    <option value="شخصي">شخصي 👤</option>
-                                    <option value="دراسة">دراسة 📚</option>
-                                    <option value="عاجل">عاجل 🚨</option>
+                                    <option value="عمل">عمل</option>
+                                    <option value="شخصي">شخصي</option>
+                                    <option value="دراسة">دراسة</option>
+                                    <option value="عاجل">عاجل</option>
                                 </select>
                             </div>
                             <div class="select-group">
-                                <label for="task-priority"><i class="fa-solid fa-flag"></i> الأولوية:</label>
+                                <label for="task-priority"><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg> الأولوية:</label>
                                 <select id="task-priority">
                                     <option value="منخفضة">منخفضة</option>
                                     <option value="متوسطة" selected>متوسطة</option>
@@ -104,11 +100,11 @@
                                 </select>
                             </div>
                             <div class="select-group">
-                                <label for="task-due"><i class="fa-regular fa-calendar"></i> الموعد:</label>
+                                <label for="task-due"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg> الموعد:</label>
                                 <input type="date" id="task-due" class="date-input">
                             </div>
                             <button type="submit" class="btn btn-primary">
-                                <i class="fa-solid fa-plus"></i> إضافة المهمة
+                                <svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg> إضافة المهمة
                             </button>
                         </div>
                     </form>
@@ -116,9 +112,9 @@
 
                 <!-- Task Filters -->
                 <div class="task-tools" role="group" aria-label="أدوات المهام">
-                    <button type="button" class="tool-btn" id="clear-done-btn"><i class="fa-solid fa-broom"></i> مسح المكتملة</button>
-                    <button type="button" class="tool-btn" id="export-btn"><i class="fa-solid fa-download"></i> تصدير</button>
-                    <label class="tool-btn" for="import-file"><i class="fa-solid fa-upload"></i> استيراد</label>
+                    <button type="button" class="tool-btn" id="clear-done-btn"><svg class="ic" aria-hidden="true"><use href="#i-broom"/></svg> مسح المكتملة</button>
+                    <button type="button" class="tool-btn" id="export-btn"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> تصدير</button>
+                    <label class="tool-btn" for="import-file"><svg class="ic" aria-hidden="true"><use href="#i-upload"/></svg> استيراد</label>
                     <input type="file" id="import-file" accept="application/json" hidden>
                 </div>
                 <div class="task-filters">
@@ -132,7 +128,7 @@
                     <!-- Dynamic tasks will be inserted here -->
                 </ul>
                 <div id="no-tasks-msg" class="empty-state hidden">
-                    <i class="fa-regular fa-clipboard"></i>
+                    <svg class="ic" aria-hidden="true"><use href="#i-clipboard"/></svg>
                     <p>لا توجد مهام مطابقة</p>
                 </div>
             </section>
@@ -141,7 +137,7 @@
             <section id="notes-view" class="view-content hidden-view">
                 <!-- Note Creation Form -->
                 <div class="card form-card">
-                    <h2><i class="fa-solid fa-pen-to-square"></i> إضافة ملاحظة جديدة</h2>
+                    <h2><svg class="ic" aria-hidden="true"><use href="#i-pen-to-square"/></svg> إضافة ملاحظة جديدة</h2>
                     <form id="add-note-form">
                         <div class="form-row">
                             <input type="text" id="note-title" placeholder="عنوان الملاحظة" required>
@@ -151,7 +147,7 @@
                         </div>
                         <div class="form-options">
                             <div class="color-picker-group">
-                                <label><i class="fa-solid fa-palette"></i> لون الملاحظة:</label>
+                                <label><svg class="ic" aria-hidden="true"><use href="#i-palette"/></svg> لون الملاحظة:</label>
                                 <div class="color-options">
                                     <label class="color-circle bg-blue active">
                                         <input type="radio" name="note-color" value="blue" checked>
@@ -171,7 +167,7 @@
                                 </div>
                             </div>
                             <button type="submit" class="btn btn-secondary">
-                                <i class="fa-solid fa-plus"></i> حفظ الملاحظة
+                                <svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg> حفظ الملاحظة
                             </button>
                         </div>
                     </form>
@@ -182,7 +178,7 @@
                     <!-- Dynamic notes will be inserted here -->
                 </div>
                 <div id="no-notes-msg" class="empty-state hidden">
-                    <i class="fa-regular fa-folder-open"></i>
+                    <svg class="ic" aria-hidden="true"><use href="#i-folder-open"/></svg>
                     <p>لا توجد ملاحظات مطابقة</p>
                 </div>
             </section>
